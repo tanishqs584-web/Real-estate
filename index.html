@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Estates | Luxury Homes, Commercial Spaces & Investments</title>
+    <meta
+      name="description"
+      content="Prime Estates curates luxury homes, commercial spaces, and investment opportunities with verified listings, expert agents, market insights, and concierge property guidance."
+    />
+    <meta name="theme-color" content="#0F172A" />
+    <meta property="og:title" content="Prime Estates | Find Your Dream Property" />
+    <meta
+      property="og:description"
+      content="Luxury homes, commercial spaces and investment opportunities with concierge-level real estate advisory."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=80"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Prime Estates",
+        "description": "Luxury real estate advisory for homes, commercial spaces, and investment opportunities.",
+        "url": "https://prime-estates.example",
+        "areaServed": ["New York", "Miami", "Los Angeles", "Dubai", "London"],
+        "telephone": "+1-212-555-0198",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "515 Madison Avenue",
+          "addressLocality": "New York",
+          "addressRegion": "NY",
+          "postalCode": "10022",
+          "addressCountry": "US"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader-mark">PE</div>
+      <span>Prime Estates</span>
+    </div>
+
+    <div class="progress-shell" aria-hidden="true"><span class="progress-bar"></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Prime Estates home">
+        <span class="brand-mark">PE</span>
+        <span>Prime Estates</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#properties">Properties</a>
+        <a href="#insights">Insights</a>
+        <a href="#agents">Agents</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+        <a class="header-cta" href="#consultation">Book Consultation</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Private advisory for exceptional addresses</p>
+          <h1>Find Your Dream Property</h1>
+          <p class="hero-subtitle">
+            Luxury Homes, Commercial Spaces &amp; Investment Opportunities.
+          </p>
+
+          <form class="search-panel" aria-label="Advanced property search">
+            <label class="search-field wide">
+              <span>Location</span>
+              <input type="search" placeholder="City, neighborhood, landmark" />
+            </label>
+            <label class="search-field">
+              <span>Property Type</span>
+              <select>
+                <option>Luxury Villa</option>
+                <option>Penthouse</option>
+                <option>Waterfront Estate</option>
+                <option>Commercial Tower</option>
+              </select>
+            </label>
+            <div class="segmented" role="group" aria-label="Buy or rent">
+              <button class="active" type="button">Buy</button>
+              <button type="button">Rent</button>
+            </div>
+            <label class="search-field range-field">
+              <span>Price Range <strong id="priceValue">$8.5M</strong></span>
+              <input id="priceRange" type="range" min="1" max="30" value="8.5" step="0.5" />
+            </label>
+            <label class="search-field compact">
+              <span>Beds</span>
+              <select><option>4+</option><option>3+</option><option>5+</option></select>
+            </label>
+            <label class="search-field compact">
+              <span>Baths</span>
+              <select><option>3+</option><option>4+</option><option>5+</option></select>
+            </label>
+            <label class="search-field compact">
+              <span>Area</span>
+              <select><option>4,000+ sq.ft</option><option>7,500+ sq.ft</option></select>
+            </label>
+            <button class="search-button magnetic" type="submit">Search Estates</button>
+          </form>
+        </div>
+        <a class="scroll-cue" href="#properties" aria-label="Scroll to properties">Explore</a>
+      </section>
+
+      <section class="ticker" aria-label="Prime Estates highlights">
+        <div class="ticker-track">
+          <span>Verified Listings</span><span>Private Viewings</span><span>Global Buyers</span>
+          <span>Investment Advisory</span><span>Luxury Rentals</span><span>Market Intelligence</span>
+          <span>Verified Listings</span><span>Private Viewings</span><span>Global Buyers</span>
+        </div>
+      </section>
+
+      <section class="section featured" id="properties">
+        <div class="section-head reveal">
+          <p class="eyebrow">Featured properties</p>
+          <h2>Residences selected for architecture, scarcity, and upside.</h2>
+        </div>
+        <div class="property-grid" id="propertyGrid"></div>
+      </section>
+
+      <section class="section split-section">
+        <div class="image-panel reveal">
+          <img
+            src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1200&q=80"
+            alt="Luxury living room with panoramic windows"
+          />
+        </div>
+        <div class="content-panel reveal">
+          <p class="eyebrow">Virtual tour suite</p>
+          <h2>Walk through signature rooms before your private showing.</h2>
+          <p>
+            Review 360 degree scenes, watch edited walkthroughs, and inspect interactive hotspots
+            for finishes, views, wellness spaces, and building services.
+          </p>
+          <div class="hotspot-stage" aria-label="Interactive property hotspots">
+            <button style="left: 18%; top: 40%">Terrace</button>
+            <button style="left: 54%; top: 28%">Chef Kitchen</button>
+            <button style="left: 72%; top: 62%">Spa Suite</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section comparison-section" id="compare">
+        <div class="section-head reveal">
+          <p class="eyebrow">Compare estates</p>
+          <h2>Build a short list with investor-grade clarity.</h2>
+        </div>
+        <div class="compare-board reveal" id="compareBoard">
+          <p>Select up to three properties from the cards above to compare price, area, location, and amenities.</p>
+        </div>
+      </section>
+
+      <section class="section about-section">
+        <div class="section-head reveal">
+          <p class="eyebrow">About Prime Estates</p>
+          <h2>Discreet representation for landmark properties and serious buyers.</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-copy reveal">
+            Prime Estates blends boutique real estate advisory with modern search technology.
+            Our team filters opportunities before they reach the market, negotiates privately,
+            and supports every client with valuation, financing, legal, and relocation partners.
+          </p>
+          <div class="stats-grid reveal">
+            <article><strong data-counter="18">0</strong><span>Years in business</span></article>
+            <article><strong data-counter="4200">0</strong><span>Properties sold</span></article>
+            <article><strong data-counter="98">0</strong><span>Client satisfaction</span></article>
+            <article><strong data-counter="36">0</strong><span>Global markets</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-section">
+        <div class="section-head reveal">
+          <p class="eyebrow">Why choose us</p>
+          <h2>Premium service built for high-stakes property decisions.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span>01</span><h3>Verified Listings</h3><p>Every property is checked for title, pricing, ownership, and provenance.</p></article>
+          <article class="feature-card reveal"><span>02</span><h3>Expert Agents</h3><p>Senior advisors with deep local relationships and private inventory access.</p></article>
+          <article class="feature-card reveal"><span>03</span><h3>Secure Transactions</h3><p>Escrow, documentation, and due diligence guided through closing.</p></article>
+          <article class="feature-card reveal"><span>04</span><h3>Investment Guidance</h3><p>Yield, appreciation, tax, and exit planning for global portfolios.</p></article>
+          <article class="feature-card reveal"><span>05</span><h3>Market Analysis</h3><p>Live pricing signals, rental comps, and neighborhood momentum reports.</p></article>
+        </div>
+      </section>
+
+      <section class="section insights-section" id="insights">
+        <div class="section-head reveal">
+          <p class="eyebrow">Investment insights</p>
+          <h2>Market intelligence designed for confident acquisition.</h2>
+        </div>
+        <div class="insight-grid">
+          <article class="chart-card reveal">
+            <h3>Luxury Appreciation Index</h3>
+            <div class="bar-chart" aria-label="Property appreciation chart">
+              <span style="height: 42%"></span><span style="height: 58%"></span><span style="height: 51%"></span>
+              <span style="height: 74%"></span><span style="height: 82%"></span><span style="height: 93%"></span>
+            </div>
+          </article>
+          <article class="ai-card reveal">
+            <p class="eyebrow">AI recommendation</p>
+            <h3>Based on your interest in waterfront estates</h3>
+            <p>Three off-market homes match your target yield, privacy needs, and preferred school zones.</p>
+            <button class="text-button">Generate Matches</button>
+          </article>
+          <article class="dashboard-card reveal">
+            <h3>Portfolio snapshot</h3>
+            <dl><div><dt>Projected ROI</dt><dd>11.8%</dd></div><div><dt>Rental Yield</dt><dd>6.4%</dd></div><div><dt>Alert Matches</dt><dd>12</dd></div></dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="section calculator-map">
+        <div class="mortgage-card reveal">
+          <p class="eyebrow">Mortgage calculator</p>
+          <h2>Estimate your monthly EMI.</h2>
+          <div class="calc-grid">
+            <label>Loan Amount <input id="loanAmount" type="number" value="2500000" /></label>
+            <label>Down Payment <input id="downPayment" type="number" value="500000" /></label>
+            <label>Interest Rate <input id="interestRate" type="number" value="5.8" step="0.1" /></label>
+            <label>Loan Tenure <input id="loanYears" type="number" value="20" /></label>
+          </div>
+          <output id="emiOutput">$14,079 / month</output>
+        </div>
+        <div class="map-card reveal">
+          <p class="eyebrow">Property map</p>
+          <h2>Schools, hospitals, shopping, and transit at a glance.</h2>
+          <div class="map-visual" aria-label="Interactive property map">
+            <span class="pin home" style="left: 48%; top: 42%">Estate</span>
+            <span class="pin" style="left: 28%; top: 35%">School</span>
+            <span class="pin" style="left: 68%; top: 30%">Metro</span>
+            <span class="pin" style="left: 62%; top: 66%">Hospital</span>
+            <span class="pin" style="left: 34%; top: 68%">Retail</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section agents-section" id="agents">
+        <div class="section-head reveal">
+          <p class="eyebrow">Agent team</p>
+          <h2>Senior advisors with boardroom discipline and concierge instincts.</h2>
+        </div>
+        <div class="agent-grid">
+          <article class="agent-card reveal"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Agent Sophia Laurent" /><h3>Sophia Laurent</h3><p>14 years luxury residential</p><span>+1 212 555 0184</span><div>★★★★★</div></article>
+          <article class="agent-card reveal"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Agent Marcus Hale" /><h3>Marcus Hale</h3><p>Commercial acquisitions</p><span>+1 212 555 0126</span><div>★★★★★</div></article>
+          <article class="agent-card reveal"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Agent Amara Chen" /><h3>Amara Chen</h3><p>Global relocation advisor</p><span>+1 212 555 0172</span><div>★★★★★</div></article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-head reveal">
+          <p class="eyebrow">Client testimonials</p>
+          <h2>Success stories from buyers, sellers, and portfolio investors.</h2>
+        </div>
+        <div class="testimonial-carousel reveal" id="testimonialCarousel">
+          <article class="testimonial active"><div class="video-thumb">▶</div><p>"Prime Estates negotiated a private waterfront purchase before it ever hit the market."</p><strong>Elena R., Miami</strong><span>★★★★★</span></article>
+          <article class="testimonial"><div class="video-thumb">▶</div><p>"Their valuation model helped us choose the highest-yield mixed-use asset in our target zone."</p><strong>David K., London</strong><span>★★★★★</span></article>
+          <article class="testimonial"><div class="video-thumb">▶</div><p>"The viewing, financing, and closing process felt impossibly smooth for an overseas purchase."</p><strong>Nadia S., Dubai</strong><span>★★★★★</span></article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Begin with a private consultation.</h2>
+          <p>515 Madison Avenue, New York, NY 10022</p>
+          <p>Business hours: Mon-Sat, 8:00 AM - 8:00 PM</p>
+          <p>Emergency support: 24/7 for active clients</p>
+          <div class="office-map">Embedded map preview</div>
+        </div>
+        <form class="contact-form reveal" id="consultation">
+          <label>Name <input type="text" placeholder="Your name" required /></label>
+          <label>Email <input type="email" placeholder="you@example.com" required /></label>
+          <label>Interest <select><option>Buy a luxury home</option><option>Sell a property</option><option>Investment advisory</option><option>Commercial space</option></select></label>
+          <label>Message <textarea placeholder="Tell us what you are looking for"></textarea></label>
+          <button class="search-button" type="submit">Request Callback</button>
+        </form>
+      </section>
+    </main>
+
+    <aside class="saved-drawer" id="savedDrawer" aria-label="Saved properties">
+      <button class="drawer-close" type="button" aria-label="Close saved properties">×</button>
+      <h2>Saved Properties</h2>
+      <div id="savedList"></div>
+      <h3>Recently Viewed</h3>
+      <div id="recentList"></div>
+    </aside>
+
+    <div class="detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-label="Property details">
+      <div class="detail-panel">
+        <button class="modal-close" type="button" aria-label="Close details">×</button>
+        <div id="detailContent"></div>
+      </div>
+    </div>
+
+    <button class="sticky-inquiry" type="button">Inquiry</button>
+    <button class="whatsapp" type="button" aria-label="Open WhatsApp chat">WA</button>
+    <button class="chat-widget" type="button">Live Chat</button>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">PE</span><span>Prime Estates</span></a>
+        <p>Luxury property advisory for exceptional homes and strategic investments.</p>
+      </div>
+      <nav aria-label="Footer links">
+        <a href="#properties">Luxury Homes</a>
+        <a href="#compare">Compare</a>
+        <a href="#insights">Market Trends</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <form class="newsletter">
+        <label>Property Alerts <input type="email" placeholder="Email address" /></label>
+        <button type="submit">Subscribe</button>
+      </form>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
